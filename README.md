@@ -1,7 +1,7 @@
-# Implementação de Servidores em Nuvem — UniFAAT 2027-1
+# Implantação de Servidores em Nuvem — UniFAAT 2027-1
 
 **Curso:** Análise e Desenvolvimento de Sistemas (ADS) — 3º semestre
-**Disciplina:** Implementação de Servidores em Nuvem
+**Disciplina:** Implantação de Servidores em Nuvem
 **Professor:** Alexandre Tavares
 **Instituição:** Centro Universitário UniFAAT — Atibaia/SP
 **Semestre:** 2027-1

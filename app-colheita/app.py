@@ -2,7 +2,7 @@
 Colheita — sistema de pedidos da Cooperativa Colheita Viva.
 
 Aplicação propositalmente simples, usada como "carga de trabalho" ao longo
-das 15 aulas da disciplina Implementação de Servidores em Nuvem.
+das 15 aulas da disciplina Implantação de Servidores em Nuvem.
 
 Configuração por variáveis de ambiente (12-factor):
   DATABASE_URL   URL SQLAlchemy do banco. Padrão: sqlite:///colheita.db

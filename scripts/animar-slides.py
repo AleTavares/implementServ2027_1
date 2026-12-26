@@ -57,7 +57,7 @@ paginate: true
 transition: fade
 lang: pt-BR
 header: '![h:34](../docs/img/unifaat/logo-unifaat.png)'
-footer: "Implementação de Servidores em Nuvem — UniFAAT 2027-1 | Prof. Alexandre Tavares"
+footer: "Implantação de Servidores em Nuvem — UniFAAT 2027-1 | Prof. Alexandre Tavares"
 style: |
   @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
   /* tema-unifaat */
