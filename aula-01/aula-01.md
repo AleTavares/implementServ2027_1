@@ -57,6 +57,10 @@ style: |
   section.abertura h2 { color: #a9d9ec; font-weight: 600; font-size: 1em; margin: 0 0 26px; animation: sobe .8s .5s ease-out both; }
   section.abertura p { color: #c9d9e6; font-size: .8em; margin: 4px 0; }
   section.abertura strong { color: #fff; }
+  /* QR Code da aula no primeiro slide (scripts/gerar-qrcodes.py) */
+  section.abertura p:has(> img[src$="qr-aula.png"]) { position: absolute; right: 96px; top: 392px; width: 240px; margin: 0; padding: 0 0 14px; background: #fff; border-radius: 12px; color: #00365d; font-size: 16px; font-weight: 600; line-height: 1.2; text-align: center; }
+  section.abertura img[src$="qr-aula.png"] { display: block; margin: 0 auto; border-radius: 12px; }
+  section.abertura img[src$="qr-aula.png"] + br { display: none; }
   section.episodio { background: #f3f7fa; border-left: 18px solid #21699e; }
   section.episodio h1 { color: #00365d; }
   section.destaque { background: #00365d; color: #fff; justify-content: center; text-align: center; border-bottom: none; }
@@ -146,6 +150,9 @@ style: |
 **Operação Colheita na Nuvem**
 
 Prof. Alexandre Tavares · UniFAAT · 2027-1
+
+![w:240 QR Code desta aula no GitHub](img/qr-aula.png)
+Abra esta aula no GitHub
 
 ![icone-capa](../docs/img/aws/ec2.svg) ![icone-capa](../docs/img/aws/s3.svg) ![icone-capa](../docs/img/aws/iam.svg) ![icone-capa](../docs/img/aws/rds.svg) ![icone-capa](../docs/img/aws/ebs.svg) ![icone-capa](../docs/img/aws/vpc.svg)
 

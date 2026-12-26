@@ -16,6 +16,7 @@ O que faz:
     feixe de ondas de docs/img/fundo-abertura.svg (scripts/gerar-fundo-abertura.py), logo
     branco no alto e os ícones dos serviços principais da aula;
   - nas outras capas (<!-- _class: capa -->), esconde o logo do cabeçalho e põe o logo branco;
+  - (o QR Code do primeiro slide vem de scripts/gerar-qrcodes.py; aqui fica só o estilo)
   - na abertura, o logo (![logo-abertura]) surge, brilha e tem um raio de luz no contorno;
   - no último slide (capa), põe o logo grande animado à direita (![logo-final]), com um raio
     de luz contornando o cartão, no lugar do logo pequeno do topo;
@@ -108,6 +109,10 @@ style: |
   section.abertura h2 { color: #a9d9ec; font-weight: 600; font-size: 1em; margin: 0 0 26px; animation: sobe .8s .5s ease-out both; }
   section.abertura p { color: #c9d9e6; font-size: .8em; margin: 4px 0; }
   section.abertura strong { color: #fff; }
+  /* QR Code da aula no primeiro slide (scripts/gerar-qrcodes.py) */
+  section.abertura p:has(> img[src$="qr-aula.png"]) { position: absolute; right: 96px; top: 392px; width: 240px; margin: 0; padding: 0 0 14px; background: #fff; border-radius: 12px; color: #00365d; font-size: 16px; font-weight: 600; line-height: 1.2; text-align: center; }
+  section.abertura img[src$="qr-aula.png"] { display: block; margin: 0 auto; border-radius: 12px; }
+  section.abertura img[src$="qr-aula.png"] + br { display: none; }
   section.episodio { background: #f3f7fa; border-left: 18px solid #21699e; }
   section.episodio h1 { color: #00365d; }
   section.destaque { background: #00365d; color: #fff; justify-content: center; text-align: center; border-bottom: none; }
