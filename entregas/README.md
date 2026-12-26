@@ -68,8 +68,8 @@ Exemplo de título: `[Aula 04] RA: 2027101234`
 4. **Só o RA, sem o nome.** Este repositório é público: não ponha o seu nome no título, no `entrega.md` nem na mensagem do commit. O RA vai em **três lugares**, sempre igual e só com números: a pasta, o título do PR e a linha `**RA:**` do `entrega.md`.
 5. **Confira o RA antes de abrir o PR.** O PR é **recusado e fechado automaticamente** se os três não baterem ou se o RA já tiver sido usado por outra conta. Nesse caso, corrija na mesma branch e abra um PR novo. Use a **mesma conta do GitHub** o semestre inteiro.
 6. **Nunca** inclua credenciais, chaves `.pem`, `terraform.tfvars`, `*.tfstate` ou tokens, nem no `entrega.md` nem no portfólio.
-7. Evidências devem ser **suas** e da **sua** conta do Learner Lab. Prints sem data/hora ou sem identificação (prompt, nome do recurso com seu RA) podem ser recusados.
-8. **Prazo:** 1 semana após a aula. A data considerada é a do último commit no PR.
+7. Evidências devem ser **suas** e da **sua** conta do Learner Lab. Prints sem data/hora ou sem identificação (prompt, nome do recurso com seu RA) podem ser recusados. Os prints **não** podem mostrar o seu nome: o console da AWS o exibe no canto superior direito, então corte ou cubra essa parte.
+8. **Prazo:** 1 semana após a aula (até 23h59 do dia anterior à aula seguinte). TF atrasado é aceito por mais 1 semana, com desconto de 30%. O projeto final (Aula 15) tem prazo próprio: veja [docs/avaliacao.md](../docs/avaliacao.md). A data considerada é a do último commit no PR.
 9. Antes de abrir o PR, confirme que destruiu os recursos do laboratório no Learner Lab (o crédito é único para o semestre).
 
 ## Modelo genérico do `entrega.md`

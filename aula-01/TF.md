@@ -10,7 +10,7 @@ Você é o novo Squad de Infraestrutura da Cooperativa Colheita Viva. Antes de m
 
 | Item | Detalhe |
 |------|---------|
-| **Prazo** | 1 semana a partir da data da aula |
+| **Prazo** | 1 semana após a aula (até 23h59 do dia anterior à aula seguinte) |
 | **Forma de entrega** | Pull Request (PR) para o repositório da disciplina |
 | **Pasta de entrega no fork** | `entregas/aula-01/SEU-RA/` |
 | **Conteúdo do PR** | Apenas o arquivo `entrega.md` com link do repositório + evidências |
@@ -50,7 +50,7 @@ Você é o novo Squad de Infraestrutura da Cooperativa Colheita Viva. Antes de m
 
 ## Evidência da AWS CLI
 
-[Cole a saída de `aws sts get-caller-identity` e de `aws ec2 describe-availability-zones --query "AvailabilityZones[].ZoneName" --output text`]
+[Cole a saída de `aws sts get-caller-identity --query Account --output text` (só o número da conta: a saída completa mostra o seu nome) e de `aws ec2 describe-availability-zones --query "AvailabilityZones[].ZoneName" --output text`]
 
 ## Evidência do Colheita local
 
@@ -87,7 +87,7 @@ Você é o novo Squad de Infraestrutura da Cooperativa Colheita Viva. Antes de m
 
 ### Parte C — Ambiente
 
-- [ ] `aula-01/sts.json` com a saída de `aws sts get-caller-identity`
+- [ ] `aula-01/conta.txt` com a saída de `aws sts get-caller-identity --query Account --output text`
 - [ ] `aula-01/azs.txt` com as AZs de `us-east-1`
 
 ---
@@ -96,8 +96,8 @@ Você é o novo Squad de Infraestrutura da Cooperativa Colheita Viva. Antes de m
 
 #### 1. AWS CLI configurada
 ```bash
-aws sts get-caller-identity
-# deve mostrar arn:aws:sts::...:assumed-role/voclabs/...
+aws sts get-caller-identity --query Account --output text
+# deve mostrar o número da conta (12 dígitos). Não publique a saída completa: ela traz o seu nome
 ```
 
 #### 2. Colheita rodando em contêiner
@@ -126,11 +126,11 @@ curl -s http://localhost:8000/health
 | Matriz de responsabilidade | 20% | Escolhas de IaaS/PaaS/SaaS coerentes e justificadas |
 | Evidências | 15% | AWS CLI e Colheita local comprovados, sem segredos expostos |
 
-**Nota mínima para aprovação:** 60%
+A nota do TF vai de 0 a 10, pela soma dos critérios. Regras em [docs/avaliacao.md](../docs/avaliacao.md).
 
 ---
 
-### Desafios Extras (Bônus)
+### Desafios Extras (opcionais, não valem ponto)
 
 1. **Estimativa de custo:** use a [AWS Pricing Calculator](https://calculator.aws/) para estimar o custo mensal de 1 EC2 `t3.small` + 30 GB de EBS + 10 GB de S3 em `us-east-1` e compare com o preço de um PC novo (CAPEX × OPEX).
 2. **Diagrama:** desenhe o cenário atual (draw.io, Excalidraw ou Mermaid) e salve em `docs/img/`.
@@ -152,7 +152,7 @@ curl -s http://localhost:8000/health
 
 ### Prazo e Formato de Entrega
 
-- **Prazo:** 1 semana após a aula
+- **Prazo:** 1 semana após a aula (até 23h59 do dia anterior à aula seguinte)
 - **Formato:** Pull Request no repositório da disciplina
 - **Branch:** `entregas/aula-01/SEU-RA`
 - **Target:** branch `main`

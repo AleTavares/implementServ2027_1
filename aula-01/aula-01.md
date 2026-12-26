@@ -431,7 +431,7 @@ Cada comando leva o Colheita de um estado para o próximo
 * Evidência da AWS CLI (`sts get-caller-identity`) e do Colheita rodando
 * Entrega: PR com `entregas/aula-01/SEU-RA/entrega.md`
 
-**Prazo:** 1 semana
+**Prazo:** 1 semana (até 23h59 da véspera da próxima aula)
 
 ---
 

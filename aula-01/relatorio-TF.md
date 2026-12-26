@@ -11,7 +11,7 @@
 | **Módulo** | Abertura / Módulo 1 — Infraestrutura como Serviço |
 | **Atividade** | TF 01 — Diagnóstico do cenário atual |
 | **Modalidade** | Individual, extraclasse |
-| **Prazo** | 1 semana após a aula |
+| **Prazo** | 1 semana após a aula (até 23h59 do dia anterior à aula seguinte) |
 
 ## 1. Contexto
 
@@ -52,7 +52,7 @@ O aluno cria seu repositório público de portfólio (`unifaat_infra_portifolio`
 | Matriz de responsabilidade | 20% |
 | Evidências | 15% |
 
-Nota mínima para considerar a atividade entregue: 60%.
+A nota vai de 0 a 10, pela soma dos critérios. Não há nota mínima.
 
 ## 7. Recursos necessários
 

@@ -248,11 +248,11 @@ Salve as saídas para o diagnóstico:
 
 ```bash
 cd ../unifaat_infra_portifolio
-aws sts get-caller-identity > aula-01/sts.json
+aws sts get-caller-identity --query Account --output text > aula-01/conta.txt
 aws ec2 describe-availability-zones --query "AvailabilityZones[].ZoneName" --output text > aula-01/azs.txt
 ```
 
-> ⚠️ **Nunca** faça commit de `~/.aws/credentials`. O arquivo `sts.json` não contém segredos (só IDs), pode ir para o portfólio.
+> ⚠️ **Nunca** faça commit de `~/.aws/credentials`. A saída completa do `get-caller-identity` traz o seu **nome** no ARN: não a publique. O `conta.txt` tem só o número da conta e pode ir para o portfólio.
 
 ✅ **Checkpoint 2:** `aws sts get-caller-identity` retorna um ARN com `assumed-role/voclabs`.
 

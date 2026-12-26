@@ -215,11 +215,11 @@ Spec (Markdown) → Kiro/LLM gera IaC → terraform validate → terraform plan 
 
 Resumo (detalhes em [docs/avaliacao.md](docs/avaliacao.md)):
 
-| Componente | Peso |
+| Componente | Pontos na nota final |
 |---|:---:|
-| TAs (questões antes da aula, 15×) | 10% |
-| TFs das aulas 01 a 14 (via PR) | 50% |
-| Projeto final: go-live + relatório + apresentação (Aula 15) | 40% |
+| Prova (Aula 15): prática, 5,0 + teórica, 5,0 = 0 a 10, com peso 8 | 8,0 |
+| TFs das aulas 01 a 14 (via PR) | 1,5 |
+| TAs (questões antes da aula, 15×) | 0,5 |
 
 ## Pré-requisitos dos alunos
 
