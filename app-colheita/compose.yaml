@@ -1,0 +1,29 @@
+# Ambiente local completo: aplicação + PostgreSQL (Aula 08)
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg2://colheita:colheita@db:5432/colheita
+      APP_VERSAO: "2.0.0-container"
+    depends_on:
+      db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: colheita
+      POSTGRES_PASSWORD: colheita   # apenas para laboratório local!
+      POSTGRES_DB: colheita
+    volumes:
+      - dados-db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U colheita"]
+      interval: 5s
+      retries: 10
+
+volumes:
+  dados-db:
