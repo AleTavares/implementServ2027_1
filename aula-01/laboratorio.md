@@ -143,7 +143,7 @@ EOF
 ```markdown
 # unifaat_infra_portifolio
 
-Portfólio da disciplina **Implementação de Servidor e Nuvem** — UniFAAT 2027-1
+Portfólio da disciplina **Implementação de Servidores em Nuvem** — UniFAAT 2027-1
 
 **Autoria:** seu usuário do GitHub (o nome é opcional; **não ponha o RA**, porque o repositório é público)
 

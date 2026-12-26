@@ -1,11 +1,11 @@
-# Implementação de Servidor e Nuvem (Cloud) — UniFAAT 2027-1
+# Implementação de Servidores em Nuvem — UniFAAT 2027-1
 
 **Curso:** Análise e Desenvolvimento de Sistemas (ADS) — 3º semestre
-**Disciplina:** Implementação de Servidor e Nuvem (Cloud)
+**Disciplina:** Implementação de Servidores em Nuvem
 **Professor:** Alexandre Tavares
 **Instituição:** Centro Universitário UniFAAT — Atibaia/SP
 **Semestre:** 2027-1
-**Carga horária:** 60 horas (15 aulas de 4 horas)
+**Carga horária:** 80 horas, sendo 60 horas em 15 aulas presenciais de 4 horas e 20 horas de atividades em casa (TAs e TFs)
 **Ambiente de nuvem:** AWS Academy **Learner Lab** (região `us-east-1`)
 
 ---

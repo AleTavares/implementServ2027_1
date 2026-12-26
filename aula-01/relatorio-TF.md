@@ -4,7 +4,7 @@
 |---|---|
 | **Instituição** | Centro Universitário UniFAAT |
 | **Curso** | Análise e Desenvolvimento de Sistemas — 3º semestre |
-| **Disciplina** | Implementação de Servidor e Nuvem (Cloud) |
+| **Disciplina** | Implementação de Servidores em Nuvem |
 | **Professor** | Alexandre Tavares |
 | **Período** | 2027-1 |
 | **Aula** | 01 de 15 — Kickoff: modelos de nuvem e AWS Learner Lab |

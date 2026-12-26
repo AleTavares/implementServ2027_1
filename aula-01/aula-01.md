@@ -5,7 +5,7 @@ paginate: true
 transition: fade
 lang: pt-BR
 header: '![h:34](../docs/img/unifaat/logo-unifaat.png)'
-footer: "Implementação de Servidor e Nuvem — UniFAAT 2027-1 | Prof. Alexandre Tavares"
+footer: "Implementação de Servidores em Nuvem — UniFAAT 2027-1 | Prof. Alexandre Tavares"
 style: |
   @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
   /* tema-unifaat */
@@ -143,7 +143,7 @@ style: |
 
 ![logo-abertura](../docs/img/unifaat/logo-unifaat-branco.png)
 
-# Implementação de Servidor e Nuvem
+# Implementação de Servidores em Nuvem
 
 ## Aula 01 — Kickoff
 

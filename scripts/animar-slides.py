@@ -57,7 +57,7 @@ paginate: true
 transition: fade
 lang: pt-BR
 header: '![h:34](../docs/img/unifaat/logo-unifaat.png)'
-footer: "Implementação de Servidor e Nuvem — UniFAAT 2027-1 | Prof. Alexandre Tavares"
+footer: "Implementação de Servidores em Nuvem — UniFAAT 2027-1 | Prof. Alexandre Tavares"
 style: |
   @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
   /* tema-unifaat */
@@ -193,6 +193,7 @@ LINHA_ICONES = re.compile(r"\n*!\[icone(?:-capa)?\]\([^)]*\)(?: !\[icone(?:-capa
 
 
 def sem_codigo(texto):
+    texto = re.sub(r"<!-- *\nNotas do profes[s]or\n.*?-->", "", texto, flags=re.S)  # notas não geram ícones
     return re.sub(r"```.*?```", "", texto, flags=re.S)
 
 
