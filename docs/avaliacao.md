@@ -2,7 +2,7 @@
 
 | Componente | Valor | Peso na nota final | Como é avaliado |
 |---|:---:|:---:|---|
-| **Prova prática** — projeto final (Aula 15) | 5,0 | | Go-live da Colheita no Learner Lab, relatório final e apresentação à banca |
+| **Prova prática** — projeto final (Aula 15) | 5,0 | | Go-live da Colheita no Learner Lab, feito **em casa**, com relatório final e gravação |
 | **Prova teórica** (Aula 15) | 5,0 | | Individual, escrita, sem consulta: 7 questões de múltipla escolha e 3 dissertativas sobre o **seu** trabalho prático |
 | **Nota da prova** (prática + teórica) | 0 a 10 | **8,0** | Lançada no AVA de 0 a 10; o AVA aplica o peso |
 | **TFs** — Trabalhos de Fixação das aulas 01 a 14 | | **1,5** | O conjunto dos 14 TFs |
@@ -105,7 +105,7 @@ Se o Bruno não tivesse feito nenhum TF nem TA, a nota final dele seria só 5,2.
 
 ### Prova prática (5,0): o projeto final
 
-É a Colheita completa, recriada do zero a partir do seu portfólio no Learner Lab, com o relatório final e a apresentação à banca.
+É feita **em casa**, na semana anterior à Aula 15: a Colheita completa, recriada do zero a partir do seu portfólio no Learner Lab, com um game day, o relatório final e uma gravação de até 10 minutos.
 
 | Critério | Pontos |
 |---|:---:|
@@ -114,9 +114,9 @@ Se o Bruno não tivesse feito nenhum TF nem TA, a nota final dele seria só 5,2.
 | Segurança: rede em camadas, IAM de menor privilégio, segredos fora do código | 0,75 |
 | Agente de IA isolado, com ferramentas liberadas por política e auditoria | 0,75 |
 | Observabilidade e custos: alarmes, dashboard, tags, relatório de custos | 0,5 |
-| Relatório final e apresentação (clareza, decisões justificadas, demonstração ao vivo) | 0,75 |
+| Relatório final e gravação (clareza, decisões justificadas, demonstração do sistema no ar) | 0,75 |
 
-**Prazo:** o portfólio (`projeto-final/`, relatório e slides) precisa estar no GitHub até 23h59 da véspera da Aula 15. O `entrega.md`, com as evidências do dia, pode chegar até 48 h depois da aula. O que chegar fora desses prazos vale **zero**, salvo justificativa aceita pelo professor. O desconto de 30% por atraso é só dos TFs.
+**Prazo:** o portfólio (`projeto-final/`) e o PR com o `entrega.md` precisam estar no GitHub **antes do início da Aula 15**. Prova prática entregue depois disso vale **zero**, salvo justificativa aceita pelo professor. O desconto de 30% por atraso é só dos TFs.
 
 ### Prova teórica (5,0)
 

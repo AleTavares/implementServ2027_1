@@ -60,4 +60,4 @@ Computador com Git, Docker (Desktop ou Engine) e AWS CLI; conta GitHub; acesso a
 
 ## 8. Relação com o projeto final
 
-O diagnóstico define os requisitos que a solução final (Aula 15) deverá cumprir e que serão usados pela banca para avaliar o go-live.
+O diagnóstico define os requisitos que a solução final (Aula 15) deverá cumprir e que serão usados para avaliar o go-live.

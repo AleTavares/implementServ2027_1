@@ -204,7 +204,7 @@ O "servidor embaixo da mesa" e onde ele falha
 | 10–11 | Assistente de IA **isolado, governado e auditado** |
 | 12–13 | Plataforma gerenciada, banco gerenciado, relatórios de vendas |
 | 14 | Monitoramento, alarmes e custos |
-| **15** | **Go-live no AWS Learner Lab + apresentação à diretoria** |
+| **15** | **Go-live no AWS Learner Lab (em casa) + prova teórica** |
 
 ---
 

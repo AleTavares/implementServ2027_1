@@ -26,7 +26,7 @@ A diretoria tomou três decisões:
 2. Exigir que **toda a infraestrutura seja reproduzível**: "se o servidor sumir, quero tudo de volta em uma hora, sem depender de ninguém".
 3. Criar o **Assistente Colheita**, um agente de IA que responde aos produtores sobre estoque e pedidos. O tesoureiro aceitou com uma condição: *"esse robô não pode apagar nada, não pode ver a senha do banco e eu quero saber tudo o que ele fez"*.
 
-**Você faz parte do Squad de Infraestrutura contratado pela cooperativa.** Cada aula resolve um pedaço do problema. Na Aula 15 o squad faz o **go-live**: a Colheita completa rodando no **AWS Learner Lab**, construída do zero a partir do seu repositório, e apresentada à "diretoria" (banca).
+**Você faz parte do Squad de Infraestrutura contratado pela cooperativa.** Cada aula resolve um pedaço do problema. No fim, você faz o **go-live**, em casa: a Colheita completa rodando no **AWS Learner Lab**, construída do zero a partir do seu repositório e apresentada à "diretoria" numa gravação. Na **Aula 15** vem a **prova teórica**, sobre o que você construiu.
 
 ![Jornada](docs/img/jornada.svg)
 
@@ -116,7 +116,7 @@ Cada aula tem 4 horas e segue o mesmo ritmo:
 
 | Aula | Tema | Episódio | Laboratório | Entrega (TF) |
 |:---:|---|---|---|---|
-| 15 | Go-live no AWS Learner Lab e apresentação | *"Dia da Festa"* | Recriar tudo do zero, game day (falhas simuladas), demonstração | Relatório final + apresentação à banca |
+| 15 | Go-live no AWS Learner Lab e prova teórica | *"Dia da Festa"* | Em casa: recriar tudo do zero, game day (falhas simuladas) e gravação. Na aula: prova teórica | **Prova prática:** go-live + relatório final + gravação |
 
 > As aulas são publicadas neste repositório ao longo do semestre. O link da aula aparece na tabela quando o material estiver disponível.
 
@@ -227,7 +227,7 @@ Resumo (detalhes em [docs/avaliacao.md](docs/avaliacao.md)):
 - Acesso ao curso **AWS Academy Learner Lab** (convite enviado pelo professor)
 - AWS CLI v2, Terraform ≥ 1.10, Docker (Desktop ou Engine com Compose v2)
 - Editor: Kiro ou VS Code
-- A partir da Aula 10: Docker Sandboxes (`sbx`). Requer Windows 11, macOS 14+ com Apple Silicon ou Ubuntu 24.04+ com KVM. Quem não tiver um desses usa os computadores do laboratório da faculdade, os Cloud Sandboxes (`sbx --cloud`) ou faz o laboratório em dupla. Uma EC2 comum **não** serve, porque não oferece virtualização aninhada (KVM).
+- A partir da Aula 10: Docker Sandboxes (`sbx`). Requer Windows 11 (com o Windows Hypervisor Platform ligado), macOS 14+ com Apple Silicon ou Ubuntu 24.04+ com KVM. Quem não tiver um desses usa os computadores do laboratório da faculdade, os Cloud Sandboxes (`sbx --cloud`) ou faz o laboratório em dupla. Uma EC2 comum **não** serve, porque não oferece virtualização aninhada (KVM).
 
 ## Dúvidas
 

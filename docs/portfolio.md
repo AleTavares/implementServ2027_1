@@ -1,6 +1,6 @@
 # Portfólio do aluno: `unifaat_infra_portifolio`
 
-Cada aluno cria **um** repositório público no próprio GitHub chamado exatamente **`unifaat_infra_portifolio`**. Ele guarda tudo o que você constrói no semestre e é o que a banca abre na Aula 15.
+Cada aluno cria **um** repositório público no próprio GitHub chamado exatamente **`unifaat_infra_portifolio`**. Ele guarda tudo o que você constrói no semestre e é o que o professor avalia na prova prática.
 
 ## Criação (Aula 01)
 
